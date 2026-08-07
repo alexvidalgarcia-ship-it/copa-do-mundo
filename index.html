@@ -8,22 +8,38 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
+
     <header class="main-header">
-        <h1>Universo do Futebol Mundial</h1>
-        <p>Tudo sobre a Copa do Mundo em um só lugar</p>
+        <div class="header-content">
+            <h1><i class="fa-solid fa-futbol"></i> Universo do Futebol</h1>
+            <p>O seu portal definitivo sobre a Copa do Mundo e o futebol internacional</p>
+        </div>
     </header>
 
+    <nav class="nav-bar">
+        <a href="#" class="active">Início</a>
+        <a href="#noticias">Notícias</a>
+        <a href="#curiosidades">Curiosidades</a>
+        <a href="#historia">História</a>
+    </nav>
+
     <main class="container">
+        
         <article class="post">
             <div class="post-header">
-                <h2>Portal da Copa do Mundo</h2>
+                <h2>O Espetáculo Acontece: Rumos da Copa do Mundo</h2>
                 <span class="tag">Destaque</span>
             </div>
             
-            <p>Acompanhe as principais notícias, bastidores e a história do maior evento de futebol do planeta!</p>
+            <p class="post-subtitle">Acompanhe as principais novidades, bastidores, táticas e a preparação das grandes seleções para o maior torneio de futebol do planeta!</p>
             
             <div class="img-wrapper">
-                <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800" alt="Estádio de futebol" class="post-img">
+                <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800" alt="Estádio de futebol lotado" class="post-img">
+            </div>
+
+            <div class="post-content">
+                <p>A Copa do Mundo vai além dos 90 minutos em campo. Ela representa a união de povos, rivalidades históricas e o ápice da carreira de qualquer atleta profissional. A cada edição, novas lendas surgem e histórias inesquecíveis são gravadas no livro do esporte mundial.</p>
+                <p>Das táticas inovadoras de treinadores aos momentos de pura genialidade individual, nossa cobertura traz os bastidores das Eliminatórias, convocações polêmicas e as análises detalhadas de cada grupo.</p>
             </div>
             
             <div class="interacao">
@@ -31,10 +47,48 @@
                     <i class="fa-regular fa-heart"></i>
                     <span class="btn-text">Curtir</span>
                 </button>
-                <span class="contador"><strong id="numCurtidas">0</strong> curtidas</span>
+                <span class="contador"><strong id="numCurtidas">0</strong> pessoas curtiram isso</span>
             </div>
         </article>
+
+        <section id="curiosidades" class="cards-grid">
+            <div class="card">
+                <h3><i class="fa-solid fa-trophy"></i> Maior Campeão</h3>
+                <p>O Brasil continua no topo do ranking histórico como a única seleção pentacampeã do mundo (1958, 1962, 1970, 1994 e 2002).</p>
+            </div>
+            <div class="card">
+                <h3><i class="fa-solid fa-stopwatch"></i> Gol Mais Rápido</h3>
+                <p>Hakan Şükür, da Turquia, marcou aos 11 segundos de jogo contra a Coreia do Sul na Copa de 2002.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fa-solid fa-fire"></i> Maior Artilheiro</h3>
+                <p>Miroslav Klose (Alemanha) lidera a artilharia histórica com 16 gols marcados em quatro edições do torneio.</p>
+            </div>
+        </section>
+
+        <section id="noticias" class="news-section">
+            <h2>Últimas Atualizações</h2>
+            
+            <div class="news-item">
+                <div class="news-text">
+                    <h4>Análise dos Grupos</h4>
+                    <p>Veja quem deu sorte no sorteio e quais seleções caíram no famoso "grupo da morte".</p>
+                </div>
+            </div>
+
+            <div class="news-item">
+                <div class="news-text">
+                    <h4>Estádios de Última Geração</h4>
+                    <p>Conheça as arenas sustentáveis e as tecnologias de climatização preparadas para os jogos.</p>
+                </div>
+            </div>
+        </section>
+
     </main>
+
+    <footer class="main-footer">
+        <p>&copy; Universo do Futebol Mundial - Todos os direitos reservados.</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
