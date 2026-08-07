@@ -5,25 +5,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Universo do Futebol Mundial</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <header>
+    <header class="main-header">
         <h1>Universo do Futebol Mundial</h1>
-        <p>Aqui você irá encontrar tudo sobre a Copa do Mundo</p>
+        <p>Tudo sobre a Copa do Mundo em um só lugar</p>
     </header>
 
-    <main>
+    <main class="container">
         <article class="post">
-            <h2>Portal da Copa do Mundo</h2>
+            <div class="post-header">
+                <h2>Portal da Copa do Mundo</h2>
+                <span class="tag">Destaque</span>
+            </div>
+            
             <p>Acompanhe as principais notícias, bastidores e a história do maior evento de futebol do planeta!</p>
             
-            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800" alt="Estádio de futebol" class="post-img">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800" alt="Estádio de futebol" class="post-img">
+            </div>
             
             <div class="interacao">
-                <button class="btn-curtir">❤️ Curtir</button>
+                <button id="btnCurtir" class="btn-curtir">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="btn-text">Curtir</span>
+                </button>
+                <span class="contador"><strong id="numCurtidas">0</strong> curtidas</span>
             </div>
         </article>
     </main>
+
+    <script src="script.js"></script>
 </body>
-</html>
 </html>
