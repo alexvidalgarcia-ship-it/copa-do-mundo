@@ -11,29 +11,34 @@
 
     <header class="main-header">
         <div class="header-content">
-            <h1><i class="fa-solid fa-futbol"></i> Universo do Futebol</h1>
+            <div class="logo">
+                <i class="fa-solid fa-futbol"></i>
+                <span>UNIVERSO DO FUTEBOL</span>
+            </div>
             <p>O seu portal definitivo sobre a Copa do Mundo e o futebol internacional</p>
         </div>
     </header>
 
     <nav class="nav-bar">
-        <a href="#" class="active">Início</a>
-        <a href="#noticias">Notícias</a>
-        <a href="#curiosidades">Curiosidades</a>
-        <a href="#historia">História</a>
+        <div class="nav-container">
+            <a href="#" class="active"><i class="fa-solid fa-house"></i> Início</a>
+            <a href="#noticias"><i class="fa-solid fa-newspaper"></i> Notícias</a>
+            <a href="#curiosidades"><i class="fa-solid fa-star"></i> Curiosidades</a>
+            <a href="#historia"><i class="fa-solid fa-book-bookmark"></i> História</a>
+        </div>
     </nav>
 
     <main class="container">
         <article class="post">
             <div class="post-header">
+                <span class="tag"><i class="fa-solid fa-fire"></i> Destaque</span>
                 <h2>O Espetáculo Acontece: Rumos da Copa do Mundo</h2>
-                <span class="tag">Destaque</span>
             </div>
 
             <p class="post-subtitle">Acompanhe as principais novidades, bastidores, táticas e a preparação das grandes seleções para o maior torneio de futebol do planeta!</p>
 
             <div class="img-wrapper">
-                <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800" alt="Estádio de futebol lotado" class="post-img">
+                <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=1200" alt="Estádio de futebol lotado" class="post-img">
             </div>
 
             <div class="post-content">
@@ -52,40 +57,45 @@
 
         <section id="curiosidades" class="cards-grid">
             <div class="card">
-                <h3><i class="fa-solid fa-trophy"></i> Maior Campeão</h3>
+                <div class="card-icon"><i class="fa-solid fa-trophy"></i></div>
+                <h3>Maior Campeão</h3>
                 <p>O Brasil continua no topo do ranking histórico como a única seleção pentacampeã do mundo (1958, 1962, 1970, 1994 e 2002).</p>
             </div>
             <div class="card">
-                <h3><i class="fa-solid fa-stopwatch"></i> Gol Mais Rápido</h3>
+                <div class="card-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                <h3>Gol Mais Rápido</h3>
                 <p>Hakan Şükür, da Turquia, marcou aos 11 segundos de jogo contra a Coreia do Sul na Copa de 2002.</p>
             </div>
             <div class="card">
-                <h3><i class="fa-solid fa-fire"></i> Maior Artilheiro</h3>
+                <div class="card-icon"><i class="fa-solid fa-fire"></i></div>
+                <h3>Maior Artilheiro</h3>
                 <p>Miroslav Klose (Alemanha) lidera a artilharia histórica com 16 gols marcados em quatro edições do torneio.</p>
             </div>
         </section>
 
         <section id="noticias" class="news-section">
-            <h2>Últimas Atualizações</h2>
+            <h2 class="section-title"><i class="fa-solid fa-bolt"></i> Últimas Atualizações</h2>
 
-            <div class="news-item">
-                <div class="news-img-wrapper">
-                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=400" alt="Sorteio das chaves do campeonato" class="news-img">
-                </div>
-                <div class="news-text">
-                    <h4>Análise dos Grupos</h4>
-                    <p>Veja quem deu sorte no sorteio e quais seleções caíram no famoso "grupo da morte".</p>
-                </div>
-            </div>
+            <div class="news-list">
+                <article class="news-item">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=500" alt="Sorteio das chaves do campeonato" class="news-img">
+                    </div>
+                    <div class="news-text">
+                        <h4>Análise dos Grupos</h4>
+                        <p>Veja quem deu sorte no sorteio e quais seleções caíram no famoso "grupo da morte".</p>
+                    </div>
+                </article>
 
-            <div class="news-item">
-                <div class="news-img-wrapper">
-                    <img src="Gemini_Generated_Image_k1hcv2k1hcv2k1hc.png" alt="Arquibancadas de um estádio moderno" class="news-img">
-                </div>
-                <div class="news-text">
-                    <h4>Estádios de Última Geração</h4>
-                    <p>Conheça as arenas sustentáveis e as tecnologias de climatização preparadas para os jogos.</p>
-                </div>
+                <article class="news-item">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=500" alt="Arquibancadas de um estádio moderno" class="news-img">
+                    </div>
+                    <div class="news-text">
+                        <h4>Estádios de Última Geração</h4>
+                        <p>Conheça as arenas sustentáveis e as tecnologias de climatização preparadas para os jogos.</p>
+                    </div>
+                </article>
             </div>
         </section>
     </main>
